@@ -1,0 +1,36 @@
+page {
+  background: #fbf9f4;
+  color: #1f1f1f;
+  font-family: -apple-system, "PingFang SC", "Noto Serif CJK SC", serif;
+  line-height: 1.85;
+}
+.wrap { padding: 40rpx 32rpx 80rpx; }
+.tag { color: #8b8273; font-size: 24rpx; letter-spacing: 2rpx; }
+h1, .h1 { font-size: 52rpx; letter-spacing: 4rpx; border-bottom: 1px solid #ddd5c6; padding-bottom: 16rpx; margin: 12rpx 0 28rpx; line-height: 1.4; }
+.lbl { color: #7a5c2e; font-size: 28rpx; letter-spacing: 3rpx; margin: 40rpx 0 8rpx; }
+.p { font-size: 30rpx; margin: 12rpx 0; }
+.p b { color: #5a3f1f; font-weight: 600; }
+.note { background: #fff; border: 1px solid #ddd5c6; border-radius: 16rpx; padding: 24rpx 26rpx; font-size: 28rpx; color: #4a4a4a; margin: 24rpx 0; }
+.card {
+  background: #fff; border: 1px solid #ddd5c6; border-radius: 20rpx;
+  padding: 28rpx 28rpx 20rpx; margin: 20rpx 0;
+}
+.card .ct { font-size: 34rpx; color: #3f3421; letter-spacing: 2rpx; margin-bottom: 8rpx; }
+.card .cs { font-size: 28rpx; margin: 6rpx 0; }
+.btn {
+  display: block; text-align: center; border: 1px solid #7a5c2e; color: #7a5c2e;
+  background: #fff; border-radius: 999rpx; font-size: 30rpx; line-height: 88rpx; height: 88rpx;
+  margin: 20rpx 0;
+}
+.btn.plain { border-color: #ddd5c6; color: #8b8273; }
+.stbox { display: flex; flex-wrap: wrap; gap: 12rpx; margin-top: 12rpx; }
+.stchip {
+  flex: 1; min-width: 140rpx; text-align: center; border: 1px solid #ddd5c6;
+  border-radius: 999rpx; padding: 14rpx 8rpx; font-size: 28rpx; color: #444; background: #fbf9f4;
+}
+.stchip.on { border-color: #7a5c2e; color: #fff; background: #7a5c2e; }
+.stchip.na { border-style: dashed; }
+.muted { color: #8b8273; font-size: 26rpx; }
+.bar { display: flex; align-items: center; justify-content: space-between; margin: 20rpx 0; font-size: 28rpx; color: #8b8273; }
+.foot { margin-top: 48rpx; padding-top: 16rpx; border-top: 1px solid #ddd5c6; font-size: 24rpx; color: #8b8273; }
+.ta { width: 100%; border: 1px solid #ddd5c6; border-radius: 12rpx; padding: 16rpx; font-size: 28rpx; background: #fff; }

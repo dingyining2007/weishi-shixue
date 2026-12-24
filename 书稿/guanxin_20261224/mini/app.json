@@ -1,0 +1,15 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/step/step",
+    "pages/doc/doc"
+  ],
+  "window": {
+    "navigationBarTitleText": "观心三态卡",
+    "navigationBarBackgroundColor": "#fbf9f4",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#fbf9f4"
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

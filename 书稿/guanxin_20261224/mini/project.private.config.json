@@ -1,0 +1,5 @@
+{
+  "description": "本机私有配置（appid 由使用者填，勿提交）",
+  "projectname": "guanxin-santai",
+  "setting": { "compileHotReLoad": true }
+}

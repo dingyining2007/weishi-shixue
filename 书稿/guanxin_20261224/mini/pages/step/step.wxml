@@ -1,0 +1,42 @@
+<view class="wrap" wx:if="{{card}}">
+  <view class="tag">观心三态卡 · 第 {{no}} / 12 张</view>
+  <view class="h1">卡 {{no}} · {{card.title}}</view>
+
+  <view class="p"><b>处境</b>：{{card.situation}}</view>
+  <view class="p"><b>固定句</b>：{{card.fixed}}</view>
+  <view class="p"><b>提示</b>：{{card.hint}}</view>
+
+  <view class="lbl">四视角（看的是同一件事）</view>
+  <view class="muted">先读每一面，再给这一面标一个态。四条三态一致即可；若你觉得不一致，在下面写理由就行。</view>
+
+  <view wx:for="{{states}}" wx:key="key" class="card">
+    <view class="ct">{{item.name}} <text class="muted" style="font-size:24rpx">码字 {{item.code}}</text></view>
+    <view class="cs">{{item.ask}}</view>
+    <view class="stbox">
+      <view wx:for="{{allStates}}" wx:for-item="s" wx:key="*this"
+            class="stchip {{item.chosen === s ? 'on' : ''}} {{s === '暂不判' ? 'na' : ''}}"
+            data-key="{{item.key}}" data-state="{{s}}" bindtap="pick">{{s}}</view>
+    </view>
+  </view>
+
+  <view wx:if="{{conflict}}" class="note" style="border-color:#a4462f;color:#a4462f">
+    这一张的四条里标了不同的态。不是错——请在下面写一句理由（写了就不算冲突）。
+  </view>
+  <view class="lbl">理由（可空）</view>
+  <textarea class="ta" value="{{reason}}" bindinput="onReason" maxlength="200"
+            placeholder="比如：这个视角下外面的条件不一样" />
+
+  <view class="bar">
+    <text>已标 {{marked}} / {{total}}</text>
+    <text>本机自记，不上传</text>
+  </view>
+
+  <view class="btn" bindtap="next">{{isLast ? '标完了，回列表' : '下一张'}}</view>
+  <view class="btn plain" bindtap="prev">上一张</view>
+  <view class="btn plain" bindtap="back">回列表</view>
+
+  <view class="foot">
+    四视角改写脱胎于唯识对「执著」的辨析与《易经》对「时位」的观察，这里只用它的<b>结构</b>：
+    不谈玄、不算命、也不说好坏。码字只是结构刻度，不是好坏。
+  </view>
+</view>

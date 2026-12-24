@@ -1,0 +1,32 @@
+<view class="wrap">
+  <view class="tag">归心小笺 · 观心三态卡</view>
+  <view class="h1">观心三态卡</view>
+
+  <view class="p"><b>一句话</b>：被一件事卡住的时候，先分清「是条件没到、还是该收力气」，再决定要不要动。</view>
+  <view class="p">这不是算命，也不说好坏；不是心理测评，不做诊断。<b>允许暂不判</b>。</view>
+
+  <view class="bar">
+    <text>已标 {{markedCards}} / {{total}} 张</text>
+    <text wx:if="{{conflicts.length > 0}}" style="color:#a4462f">有 {{conflicts.length}} 张标了两种态</text>
+    <text wx:else>本机自记，不上传</text>
+  </view>
+
+  <view wx:for="{{cards}}" wx:key="no" class="card" data-no="{{item.no}}" bindtap="open">
+    <view class="ct">卡 {{item.no}} · {{item.title}}</view>
+    <view class="cs">处境：{{item.situation}}</view>
+    <view class="bar" style="margin:8rpx 0 0">
+      <text class="muted">四视角已标 {{item.marked}} / {{item.total}}</text>
+      <text wx:if="{{item.conflict}}" style="color:#a4462f">两态未写理由</text>
+      <text wx:elif="{{item.done}}" class="muted">已标</text>
+      <text wx:else class="muted">点开标一标</text>
+    </view>
+  </view>
+
+  <view class="btn" bindtap="toDoc">三态是什么意思（说明）</view>
+  <view class="btn plain" bindtap="reset">清空本机记录</view>
+
+  <view class="foot">
+    只作形态演示，不作统计推断（n=12 的 Wilson 95% 上界 = {{wilson}}）。
+    若卡里的处境让你明显不适，请找真人：朋友、家人、或有资质的专业人士。
+  </view>
+</view>

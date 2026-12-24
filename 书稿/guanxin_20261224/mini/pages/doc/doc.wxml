@@ -1,0 +1,28 @@
+<view class="wrap">
+  <view class="tag">观心三态卡 · 说明</view>
+  <view class="h1">三态是什么意思</view>
+
+  <view wx:for="{{meaning}}" wx:key="k" class="card">
+    <view class="ct">{{item.k}}</view>
+    <view class="cs">{{item.d}}</view>
+    <view class="cs"><b>你该做什么</b>：{{item.todo}}</view>
+  </view>
+
+  <view class="lbl">先分清，别当同义词</view>
+  <view class="p"><b>可进</b>＝条件已足，可以推进。<b>待机缘</b>＝<b>外面</b>的条件还没齐，不是你不努力。<b>退避</b>＝这条路不宜继续，把力气收回来（不是消极避开、不是认输）。</view>
+  <view class="p">没法判断的时候，可以直接写 <b>暂不判</b>。</view>
+
+  <view class="lbl">这 12 张卡是什么</view>
+  <view class="note">
+    <view style="margin-bottom:12rpx">这 12 张卡是<b>处境原型</b>，不是病名：不做诊断，不做心理测评，也不说一定有用。</view>
+    <view style="margin-bottom:12rpx">每张卡的四个角度（原来看／倒过来看／反过来看／倒转反看）<b>看的是同一件事</b>——换了角度，不等于换了处境。</view>
+    <view style="margin-bottom:12rpx">这三态与视角改写，<b>脱胎于唯识对「执著」的辨析与《易经》对「时位」的观察</b>；这里只用它的<b>结构</b>：不谈玄、不算命、也不说好坏。</view>
+    <view style="margin-bottom:12rpx"><b>只作形态演示，不作统计推断</b>：12 张卡是 12 个例子，样本太小——n=12 的 Wilson 95% 上界 = <b>{{wilson}}</b>（远大于 0.05），所以这 12 张卡<b>不能当证据</b>。</view>
+    <view>若卡里的处境让你明显不适，请找<b>真人</b>：朋友、家人、或有资质的专业人士。本卡不能替代任何真人的照看。</view>
+  </view>
+
+  <view class="lbl">记录存在哪里</view>
+  <view class="p">只存在<b>你这部手机</b>（手机里），不上传、不联网、不需要登录。要清空就在首页点「清空本机记录」。</view>
+
+  <view class="foot">归心小笺 · 观心三态卡 ｜ 2026-12-24 ｜ 映射指纹 {{fingerprint}}</view>
+</view>

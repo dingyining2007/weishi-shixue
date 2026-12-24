@@ -1,0 +1,16 @@
+{
+  "description": "观心三态卡 · 小程序（归心小笺）",
+  "appid": "touristappid",
+  "projectname": "guanxin-santai",
+  "compileType": "miniprogram",
+  "libVersion": "3.5.5",
+  "setting": {
+    "urlCheck": false,
+    "es6": true,
+    "enhance": true,
+    "postcss": true,
+    "minified": true,
+    "ignoreDevUnusedFiles": false
+  },
+  "condition": {}
+}
